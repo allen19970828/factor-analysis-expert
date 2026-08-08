@@ -60,14 +60,14 @@ prompt, OpenAI Custom GPT instructions via `agents/openai.yaml`).
 不需要 clone 專案，在終端機直接執行：
 
 ```bash
-npx factor-analysis-expert
+npx @allen19970828/factor-analysis-expert
 ```
 
 安裝腳本會自動將技能檔案放入全局目錄 `~/.gemini/config/skills/factor-analysis-expert` 並檢查系統 R 環境。
 
 > 💡 **若只想安裝在當前專案目錄**（`.agents/skills/`）：
 > ```bash
-> npx factor-analysis-expert --local
+> npx @allen19970828/factor-analysis-expert --local
 > ```
 
 ### 方法 2 – 使用 git clone 安裝
