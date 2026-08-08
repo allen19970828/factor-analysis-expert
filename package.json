@@ -1,0 +1,33 @@
+{
+  "name": "factor-analysis-expert",
+  "version": "1.0.0",
+  "description": "An AI Agent Skill for rigorous EFA, CFA, scale refinement, and academic statistical reporting.",
+  "main": "bin/install.js",
+  "bin": {
+    "factor-analysis-expert": "bin/install.js"
+  },
+  "scripts": {
+    "install-skill": "node bin/install.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/allen19970828/factor-analysis-expert.git"
+  },
+  "keywords": [
+    "agent-skill",
+    "antigravity",
+    "claude",
+    "openai",
+    "factor-analysis",
+    "efa",
+    "cfa",
+    "r-stats",
+    "statistics"
+  ],
+  "author": "allen19970828",
+  "license": "MIT",
+  "bugs": {
+    "url": "https://github.com/allen19970828/factor-analysis-expert/issues"
+  },
+  "homepage": "https://github.com/allen19970828/factor-analysis-expert#readme"
+}

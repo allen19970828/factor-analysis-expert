@@ -55,29 +55,31 @@ prompt, OpenAI Custom GPT instructions via `agents/openai.yaml`).
 
 ## 安裝方式 / Installation
 
-### 方法 1 – Antigravity 全局技能（跨所有專案生效）
+### 方法 1 – 使用 npx 一鍵安裝（推薦 ⭐️⭐️⭐️）
+
+不需要 clone 專案，在終端機直接執行：
 
 ```bash
-# Clone the repository into the Antigravity global skills directory
-git clone https://github.com/<your-username>/factor-analysis-expert \
+npx factor-analysis-expert
+```
+
+安裝腳本會自動將技能檔案放入全局目錄 `~/.gemini/config/skills/factor-analysis-expert` 並檢查系統 R 環境。
+
+> 💡 **若只想安裝在當前專案目錄**（`.agents/skills/`）：
+> ```bash
+> npx factor-analysis-expert --local
+> ```
+
+### 方法 2 – 使用 git clone 安裝
+
+```bash
+# 全局安裝（跨所有專案生效）
+git clone https://github.com/allen19970828/factor-analysis-expert \
   ~/.gemini/config/skills/factor-analysis-expert
-```
 
-重新啟動 Antigravity 後即可在任何工作區呼叫此 Skill。
-
-### 方法 2 – 專案層級技能（僅當前專案生效）
-
-```bash
-# Inside your research project root
-git clone https://github.com/<your-username>/factor-analysis-expert \
+# 或專案層級安裝（僅當前專案生效）
+git clone https://github.com/allen19970828/factor-analysis-expert \
   .agents/skills/factor-analysis-expert
-```
-
-### 方法 3 – 直接 Clone 並在當前目錄使用
-
-```bash
-git clone https://github.com/<your-username>/factor-analysis-expert
-cd factor-analysis-expert
 ```
 
 ---
