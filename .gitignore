@@ -1,0 +1,60 @@
+# .gitignore for factor-analysis-expert
+
+# ── macOS ───────────────────────────────────────────────────────────────────
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+Icon?
+Thumbs.db
+
+# ── R ───────────────────────────────────────────────────────────────────────
+.Rhistory
+.RData
+.Rapp.history
+.Ruserdata
+*.Rproj.user/
+
+# ── Analysis output files (generated at runtime) ────────────────────────────
+output/
+results/
+efa_summary.json
+cfa_summary.json
+efa_loadings.csv
+efa_communalities.csv
+efa_item_diagnostics.csv
+efa_factor_correlations.csv
+efa_variance_accounted.csv
+efa_scores.csv
+cfa_fit_measures.csv
+cfa_loadings.csv
+cfa_reliability.csv
+cfa_latent_correlations.csv
+cfa_residual_variances.csv
+cfa_htmt.csv
+cfa_modification_indices.csv
+cfa_scores.csv
+
+# ── Python (if used for auxiliary scripts) ──────────────────────────────────
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+.env
+
+# ── Node / misc tools ───────────────────────────────────────────────────────
+node_modules/
+.cache/
+
+# ── IDE & editor ────────────────────────────────────────────────────────────
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# ── User-uploaded data (keep examples/ tracked but not ad-hoc uploads) ──────
+# Uncomment and customise if needed:
+# data/
+# *.sav
+# *.dta

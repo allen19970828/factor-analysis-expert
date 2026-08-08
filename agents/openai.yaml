@@ -1,0 +1,3 @@
+interface:
+  display_name: "因素分析專家"
+  short_description: "執行與判讀 EFA、CFA、量表精簡、構面萃取與因素分析報告"
